@@ -1,4 +1,4 @@
-# Artemis Dev Dashboard
+# Artemis
 
 Uma nova aba minimalista e personalizável para desenvolvedores. A identidade `{=>` combina uma chave de código com o arco e a flecha de Ártemis.
 
